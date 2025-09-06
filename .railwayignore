@@ -1,0 +1,6 @@
+frontend/
+RAILWAY_DEPLOYMENT.md
+RENDER_DEPLOYMENT.md
+README.md
+.gitignore
+plans_insert.sql 

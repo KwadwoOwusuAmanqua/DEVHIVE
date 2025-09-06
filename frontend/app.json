@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "DevHIVE",
+    "slug": "devhive-unified",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1F2937"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.devhive.unified"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo.png",
+        "backgroundColor": "#1F2937"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.devhive.unified",
+      "versionCode": 1
+    },
+    "web": {
+      "favicon": "./assets/logo.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "your-project-id"
+      }
+    }
+  }
+}
